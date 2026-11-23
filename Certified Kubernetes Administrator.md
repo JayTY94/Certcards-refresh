@@ -9,7 +9,11 @@
 
 1
 Certified Kubernetes Administrator
+Unless otherwise noted, parameters passed to the kind CLI take precedence over their equivalents in a config file. For example, if you invoke:
 
+kind create cluster --name my-cluster
+
+The name my-cluster will be used regardless of the presence of that value in your config file.
 
 
 
