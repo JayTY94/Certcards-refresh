@@ -1,15 +1,27 @@
 Define the following list of words with a format similar to the entries at the end of this message.
 
-scurrilous
-jerry shop
-cavil
-skald
-barrows
-louche dignity
-footpad
-cosseted (indulgence)
-faff
-
+bunting
+morning suit
+velour
+Punch and Judy
+beadle
+appellative
+pinnance
+feathered the propeller
+norton motorcycle
+moggy
+glace cherry
+cadging (a ride)
+Mrs. De Winter
+Sopwith Camel
+Meccano
+Hebridean
+volte-face
+spurious
+garden roller
+skulduggery
+laconic
+nattily dressed
 
 ===================
 Tabula rasa (TAB-yoo-luh RAY-suh)
