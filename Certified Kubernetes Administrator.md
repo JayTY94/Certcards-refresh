@@ -3,7 +3,13 @@
 
 38
 Certified Kubernetes Administrator
+Remember that when you're looking for resource usage on nodes, the command to use is
 
+  # Show metrics for all nodes
+  kubectl top node
+  
+  # Show metrics for a given node
+  kubectl top node NODE_NAME
 
 
 
@@ -11,14 +17,22 @@ Certified Kubernetes Administrator
 
 39
 Certified Kubernetes Administrator
+Expose the nginx-pod internally within the cluster using a Service named nginx-service .
+kubectl expose pod nginx-pod --name=nginx-service --port=80 --target-port=80 --type=ClusterIP
 
-
+Use port forwarding to service to access the Welcome content of nginx-pod using the curl command.
+kubectl port-forward service/nginx-service 8080:80
 
 
 
 
 40
 Certified Kubernetes Administrator
+Forward one or more local ports to a pod.
+Use resource type/name such as deployment/mydeployment to select a pod. Resource type defaults to 'pod' if omitted.
+If there are multiple pods matching the criteria, a pod will be selected automatically. The forwarding session ends when the selected pod terminates, and a rerun of the command is needed to resume forwarding.
+
+kubectl port-forward TYPE/NAME [options] [LOCAL_PORT:]REMOTE_PORT [...[LOCAL_PORT_N:]REMOTE_PORT_N]
 
 
 
