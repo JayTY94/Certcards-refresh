@@ -3,38 +3,6 @@
 
 
 
-41
-Certified Kubernetes Administrator
-
-
-
-
-
-
-42
-Certified Kubernetes Administrator
-
-
-
-
-
-
-43
-Certified Kubernetes Administrator
-
-
-
-
-
-
-44
-Certified Kubernetes Administrator
-
-
-
-
-
-
 45
 Certified Kubernetes Administrator
 
