@@ -1,27 +1,45 @@
 Define the following list of words with a format similar to the entries at the end of this message.
 
-bunting
-morning suit
-velour
-Punch and Judy
-beadle
-appellative
-pinnance
-feathered the propeller
-norton motorcycle
-moggy
-glace cherry
-cadging (a ride)
-Mrs. De Winter
-Sopwith Camel
-Meccano
-Hebridean
-volte-face
-spurious
-garden roller
-skulduggery
-laconic
-nattily dressed
+osintframework.com
+maltego
+spiderfoot
+shodan
+browser fingerprinting
+textfree.us
+tutanota
+pipl
+spokeo
+sentinel hub
+search engine "site:" operator
+search engine "intext:" operator
+tineye.com
+sherlock project (usernames)
+domaintools.com
+whoxy.com
+metagoofil
+proxychains4
+DirBuster
+Fingerprinting Organizations with Collected Archives (FOCA)
+Gephi
+Recon-ng
+IPQS
+Industrial Control Systems (ICS)
+Trace Labs-OS
+Aircrack-ng
+Airodump-ng
+Basic Service Set Identifier (BSSID)
+bellingcat.org
+sector035.nl
+theHarvester
+virustotal.com
+2016 DNC hack
+MGM Resorts International hack
+trellix.com
+haveibeenpwned.com
+zeek.org
+Exotic Lily
+Cobalt Dickon group
+krebsonsecurity.com
 
 ===================
 Tabula rasa (TAB-yoo-luh RAY-suh)
@@ -52,11 +70,13 @@ streptomycin (strep-toh-MY-sin)
 noun
 An antibiotic used to treat bacterial infections, especially tuberculosis.
 Example: Streptomycin revolutionized medicine by offering an effective treatment for TB.
+
 ===================
 Tabula Rasa (TAB-yoo-luh RAY-suh)
 noun
 Literally "blank slate"; the philisophical idea that the mind starts without innate content.
 Example: Locke argued that we are all born as tabula rasa and learn through experience.
+
 ===================
 
 ===================
