@@ -6911,3 +6911,37 @@ OSINT Handbook, Dale Meredith
 Airodump-ng
 
 A wireless monitoring utility within the Aircrack-ng suite that captures wireless network traffic.
+
+
+
+
+
+
+
+1
+Pre-Commit Hooks (Git)
+- Purpose: Automatically check code before a Git commit is created.
+
+
+
+
+
+2
+Pre-Commit Hooks (Git)
+- Common uses: Formatting, linting, syntax validation, and detecting accidentally committed secrets.
+
+
+
+
+
+3
+Pre-Commit Hooks (Git)
+- Configuration: The pre-commit framework uses .pre-commit-config.yaml to define hooks and their versions.
+
+
+
+
+
+4
+Pre-Commit Hooks (Git)
+- Failure behavior: A failing hook stops the commit. Fix the issue, stage the changes, and retry.
